@@ -298,4 +298,4 @@ elOperation.addEventListener('change', function () {
 // =====================================
 
 restartGame()
-// oyinni tugashi
+
