@@ -272,7 +272,8 @@ elInput.addEventListener('keydown', function (event) {
     }
 
 })
-
+// Bu mening kommentariyam
+console.log("Salom");
 
 // Amal o'zgartirilganda
 
