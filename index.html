@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Matematika Challenge</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+        <div class="container header-container">
+
+            <a class="header-title" href="./index.html">
+                Matematika Challenge
+            </a>
+            <a href="">Telegram</a>
+        </div>
+    </header>
+
+
+    <!-- HERO -->
+
+    <section class="hero">
+        <div class="container hero-container">
+
+            <h1 class="hero-title">
+                Assalomu alaykum!
+            </h1>
+
+            <p class="hero-text">
+                Matematika o'yiniga xush kelibsiz.
+                Misollarni to'g'ri yeching, ball to'plang
+                va o'z bilimingizni sinab ko'ring!
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- MAIN -->
+
+    <main class="main">
+        <div class="container main-container">
+
+            <!-- LEFT -->
+
+            <div class="main-left-wrapper">
+
+                <label class="operation-label" for="operation">
+                    Amalni tanlang
+                </label>
+
+                <select class="operation-select" id="operation">
+
+                    <option value="add">Qo'shish (+)</option>
+                    <option value="subtract">Ayirish (-)</option>
+                    <option value="multiply">Ko'paytirish (×)</option>
+                    <option value="divide">Bo'lish (÷)</option>
+                    <option value="mixed">Aralash amallar</option>
+
+                </select>
+
+                <label class="number-input-label" for="answer">
+                    Javobingizni kiriting!
+                </label>
+
+                <input
+                    class="number-input"
+                    id="answer"
+                    type="number"
+                    placeholder="Javobni kiriting!"
+                >
+
+                <button class="check-btn">
+                    Tekshirish
+                </button>
+
+            </div>
+
+
+            <!-- RIGHT -->
+
+            <div class="main-right-wrapper">
+
+                <button class="update">
+                    Qayta boshlash
+                </button>
+
+                <span class="main-right-response">
+                    ?
+                </span>
+
+                <h2 class="question">
+                    5 + 5 = ?
+                </h2>
+
+                <p class="random-program-number">
+                    O'yinni boshlang!
+                </p>
+
+                <div class="game-info">
+
+                    <p>
+                        To'g'ri javoblar:
+                        <span class="correct-count">0</span>
+                    </p>
+
+                    <p>
+                        Ball:
+                        <span class="score">0</span>
+                    </p>
+
+                    <p>
+                        Qolgan urinishlar:
+                        <span class="attempts">3</span>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+
+    <script src="app.js"></script>
+
+</body>
+</html>

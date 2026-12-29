@@ -1,0 +1,297 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Science+Gothic:wght@100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Science Gothic", sans-serif;
+    background-color: rgb(238, 254, 249);
+    transition: background-color 0.3s;
+}
+
+.container {
+    width: 100%;
+    max-width: 1260px;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin: 0 auto;
+}
+
+/* HEADER */
+
+.header {
+    padding: 28px 0;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-title {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 35px;
+    color: goldenrod;
+}
+
+.header-img {
+    width: 40px;
+    height: 40px;
+}
+
+/* HERO */
+
+.hero {
+    padding: 40px 0;
+}
+
+.hero-container {
+    max-width: 1000px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-title {
+    margin-bottom: 16px;
+}
+
+.hero-text {
+    line-height: 32px;
+}
+
+/* MAIN */
+
+.main {
+    padding: 40px 0 60px;
+}
+
+.main-container {
+    max-width: 850px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+/* LEFT */
+
+.main-left-wrapper {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.operation-label,
+.number-input-label {
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.operation-select,
+.number-input {
+    padding: 12px;
+    font-size: 16px;
+    border: none;
+    border-bottom: 1px solid black;
+    background-color: white;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.number-input:focus,
+.operation-select:focus {
+    outline: 2px solid goldenrod;
+}
+
+.check-btn {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background-color: goldenrod;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* RIGHT */
+
+.main-right-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.update {
+    padding: 10px 24px;
+    border-radius: 8px;
+    background-color: green;
+    color: white;
+    font-weight: 600;
+    border: none;
+    margin-bottom: 18px;
+    cursor: pointer;
+}
+
+.main-right-response {
+    border: 1px solid black;
+    padding: 12px 30px;
+    margin-bottom: 14px;
+    background-color: white;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.question {
+    font-size: 30px;
+    color: goldenrod;
+    margin-bottom: 12px;
+}
+
+.random-program-number {
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.game-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    font-size: 15px;
+}
+
+.game-info span {
+    font-weight: 700;
+    color: goldenrod;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+
+    .header-title {
+        font-size: 28px;
+    }
+
+    .main-container {
+        gap: 25px;
+    }
+
+    .question {
+        font-size: 26px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+    .container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .header {
+        padding: 15px 0;
+    }
+
+    .header-title {
+        font-size: 22px;
+    }
+
+    .header-img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .hero {
+        padding: 20px 0;
+    }
+
+    .hero-title {
+        font-size: 22px;
+    }
+
+    .hero-text {
+        font-size: 14px;
+        line-height: 24px;
+    }
+
+    .main {
+        padding: 20px 0 30px;
+    }
+
+    .main-container {
+        flex-direction: column;
+        gap: 25px;
+        align-items: stretch;
+    }
+
+    .main-right-wrapper {
+        order: -1;
+        width: 100%;
+    }
+
+    .main-left-wrapper {
+        width: 100%;
+    }
+
+    .question {
+        font-size: 28px;
+    }
+
+    .main-right-response {
+        width: 100%;
+        text-align: center;
+    }
+
+    .update,
+    .check-btn {
+        width: 100%;
+        min-height: 44px;
+    }
+
+    .operation-select,
+    .number-input {
+        width: 100%;
+    }
+
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+
+    .header-title {
+        font-size: 19px;
+    }
+
+    .hero-title {
+        font-size: 19px;
+    }
+
+    .hero-text {
+        font-size: 13px;
+    }
+
+    .question {
+        font-size: 24px;
+    }
+
+}
