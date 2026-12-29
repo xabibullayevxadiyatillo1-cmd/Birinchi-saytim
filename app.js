@@ -43,7 +43,7 @@ function randomNumber(min, max) {
 // =====================================
 // 4. MISOL YARATISH
 // =====================================
-
+console.log("GitHub bilan bog'landim!");
 function generateQuestion() {
 
     if (gameOver) return
